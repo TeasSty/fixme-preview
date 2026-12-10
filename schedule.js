@@ -32,10 +32,10 @@ form.addEventListener('submit', (event) => {
 document.querySelector('#copy').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(message.value)
-    status.textContent = 'Текст скопирован. Вставьте его в чате Fixme.'
+    status.textContent = 'Сообщение скопировано. Отправьте его нам во ВКонтакте.'
   } catch {
     message.focus()
     message.select()
-    status.textContent = 'Текст выделен. Скопируйте его и вставьте в чате Fixme.'
+    status.textContent = 'Скопируйте выделенное сообщение и отправьте его нам во ВКонтакте.'
   }
 })

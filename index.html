@@ -1,38 +1,39 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Fixme — экспресс-фотосессии в Екатеринбурге. Фотографии готовы на следующий день.">
-<title>Fixme — экспресс-фотосессии в Екатеринбурге</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fixme — экспресс-фотосессии в Екатеринбурге. Фотографии готовы на следующий день.">
+  <title>Экспресс-фотосессии — Fixme Екатеринбург</title>
+  <link rel="icon" href="assets/vk-0.jpg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
-  <a class="brand" href="./" aria-label="Fixme"><img src="assets/vk-0.jpg" width="56" height="56" alt="Fixme"></a>
-  <span class="city">Екатеринбург</span>
-  <nav aria-label="Навигация"><a href="#dates">Расписание</a><a href="#works">Работы</a><a href="https://vk.ru/fixme_foto">ВКонтакте ↗</a></nav>
-</header>
-<main class="wrap">
-  <section class="intro" aria-labelledby="title">
-    <div><h1 id="title">Экспресс-<br>фотосессии</h1><p class="lead">10 минут съёмки в Екатеринбурге.<br>10–15 обработанных фото на следующий день.</p></div>
-    <div class="portraits"><img src="assets/vk-1.jpg" alt="Кадр из клипа Fixme"><img src="assets/vk-2.jpg" alt="Кадр из клипа Fixme"><img src="assets/vk-3.jpg" alt="Кадр из клипа Fixme"></div>
-  </section>
-  <section id="dates" class="section grid">
-    <h2>Ближайшие <br>съёмки</h2>
-    <div><p>Fixme публикует локации и даты в своей таблице. Свободное время подтверждает команда в VK.</p><a class="button" href="https://vk.me/fixme_foto">Спросить о свободном времени ↗</a> <a class="link secondary" href="https://docs.google.com/spreadsheets/d/10pDImn4AdtSQF1u5g8IICZXy-y9sYjHfIc-xLC7w7Fk/edit?usp=sharing">Открыть расписание ↗</a></div>
-  </section>
-  <section id="works" class="section grid">
-    <h2>Примеры <br>съёмок</h2>
-    <div><p>Кадры вверху страницы — из клипов Fixme. Больше съёмок в ленте сообщества.</p><a class="link" href="https://vk.ru/fixme_foto">Смотреть работы во ВКонтакте ↗</a></div>
-  </section>
-  <section class="section grid">
-    <h2>Где снимаем</h2>
-    <div><p>Съёмки проходят в разных локациях Екатеринбурга. Адрес и точку встречи уточните при записи. В профиле Fixme указан адрес: улица Сони Морозовой, 180.</p><a class="link" href="https://vk.me/fixme_foto">Уточнить место встречи ↗</a> <a class="link secondary" href="https://yandex.ru/maps/?text=Екатеринбург%2C%20улица%20Сони%20Морозовой%2C%20180">Адрес профиля на карте ↗</a></div>
-  </section>
-</main>
-<footer class="wrap foot"><span>Fixme · Екатеринбург</span><a href="https://vk.ru/fixme_foto">ВКонтакте ↗</a></footer>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap top">
+    <a class="brand" href="./" aria-label="Fixme — главная"><img src="assets/vk-0.jpg" width="56" height="56" alt="Fixme"></a>
+    <span class="city">Екатеринбург</span>
+    <nav aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="schedule.html">Расписание</a><a href="works.html">Работы</a><a href="contacts.html">Контакты</a></nav>
+  </header>
+  <main class="wrap" id="main">
+
+    <section class="intro">
+      <div>
+        <h1>Экспресс-<wbr>фотосессии</h1>
+        <p class="lead">10 минут съёмки в Екатеринбурге.<br>10–15 обработанных фото на следующий день.</p>
+        <div class="actions"><a class="button" href="schedule.html">Выбрать день</a><a class="link" href="works.html">Посмотреть работы ↗</a></div>
+      </div>
+      <figure class="feature"><img src="assets/vk-2.jpg" alt="Семейная съёмка Fixme на красном фоне"><figcaption>Кадр из клипа Fixme во ВКонтакте</figcaption></figure>
+    </section>
+    <section class="section grid" id="dates">
+      <h2>Ближайшие съёмки</h2>
+      <div><p>Fixme снимает в разных местах Екатеринбурга. Укажите удобный день и время, чтобы уточнить ближайшие варианты у команды.</p><a class="link" href="schedule.html">Перейти к расписанию ↗</a></div>
+    </section>
+    <section class="section grid">
+      <h2>Как проходит съёмка</h2>
+      <ol class="steps"><li>Согласуйте время и точку встречи в VK.</li><li>Приходите на площадку к назначенному времени.</li><li>Получите обработанные фотографии на следующий день.</li></ol>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Fixme · Екатеринбург</span><a href="https://vk.ru/fixme_foto">ВКонтакте ↗</a></footer>
 </body>
 </html>
-
-
